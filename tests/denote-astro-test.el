@@ -203,4 +203,26 @@
                 (should (string-match-p "Second body" text))))
           (kill-buffer buffer))))))
 
+(ert-deftest denote-astro-linked-note-does-not-prompt-on-cleanup ()
+  (denote-astro-test--site
+    (let ((target (expand-file-name "20261126T120000--target.org" denote-directory))
+          unsafe-kills)
+      (with-temp-file target
+        (insert "#+title: Target\n#+identifier: 20261126T120000\n"
+                "#+hugo_base_dir: " site "\n#+hugo_section: posts\n"
+                "#+export_file_name: target\n\nTarget body.\n"))
+      (let ((kill-original (symbol-function 'kill-buffer)))
+        (cl-letf (((symbol-function 'kill-buffer)
+                   (lambda (&optional buffer)
+                     (with-current-buffer (or buffer (current-buffer))
+                       ;; Batch Emacs skips the interactive save prompt, so
+                       ;; check the buffer state that would trigger it.
+                       (when (and (equal buffer-file-name target) (buffer-modified-p))
+                         (push (buffer-name) unsafe-kills)))
+                     (funcall kill-original buffer))))
+          (let ((text (cdr (denote-astro-test--export
+                            site "about" "" "See [[denote:20261126T120000][now]]."))))
+            (should (string-match-p (regexp-quote "[now](/posts/target/)") text)))))
+      (should-not unsafe-kills))))
+
 ;;; denote-astro-test.el ends here

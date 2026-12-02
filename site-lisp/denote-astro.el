@@ -242,6 +242,9 @@ punctuation and duplicate headings follow the same rules as the build."
         (insert-file-contents file)
         (setq buffer-file-name file
               default-directory (file-name-directory file))
+        ;; Reading a note into a temporary buffer is not an unsaved edit.
+        ;; Otherwise killing this file-associated buffer asks to save it.
+        (set-buffer-modified-p nil)
         (delay-mode-hooks (org-mode))
         (let ((info (org-export-get-environment 'hugo)))
           (cond
