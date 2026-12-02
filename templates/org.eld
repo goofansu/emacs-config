@@ -14,7 +14,6 @@ org-mode
 (post "#+export_file_name: " p n
       "#+hugo_base_dir: " (p "~/code/yejun.dev") n
       "#+hugo_section: posts" n
-      "#+hugo_publishdate: " (p (format-time-string "%Y-%m-%d")) n
       "#+hugo_draft: true")
 
 (lastmod "#+hugo_auto_set_lastmod: t")
