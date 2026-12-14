@@ -43,7 +43,17 @@
 
   ;; Capture
   (org-capture-templates
-   `(("t" "To-do" entry
+   `(("n" "Note" entry
+      (file "notes.org")
+      ,(concat "* %^{Title} %^g\n"
+               ":PROPERTIES:\n"
+               ":CAPTURED: %U\n"
+               ":CUSTOM_ID: h:%(format-time-string \"%Y%m%dT%H%M%S\")\n"
+               ":END:\n\n"
+               "%?")
+      :empty-lines-after 1
+      :prepend t)
+     ("t" "Task" entry
       (file "to-dos.org")
       ,(concat "* TODO %^{Title} %^g\n"
                ":PROPERTIES:\n"
