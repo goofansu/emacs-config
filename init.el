@@ -1,3 +1,5 @@
+;;; init.el -*- lexical-binding: t; -*-
+
 (add-to-list 'load-path (expand-file-name "modules" user-emacs-directory))
 
 ;; Custom variables

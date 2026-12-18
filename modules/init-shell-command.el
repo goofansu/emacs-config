@@ -1,3 +1,5 @@
+;;; init-shell-command.el -*- lexical-binding: t; -*-
+
 (use-package dwim-shell-command
   :pin melpa
   :bind

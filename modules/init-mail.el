@@ -1,3 +1,5 @@
+;;; init-mail.el -*- lexical-binding: t; -*-
+
 (setq user-full-name "Yejun Su"
       user-mail-address "goofan.su@gmail.com")
 

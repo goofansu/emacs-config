@@ -1,3 +1,5 @@
+;;; init-nix.el -*- lexical-binding: t; -*-
+
 (use-package nix-mode
   :pin nongnu
   :hook (before-save . apheleia-mode)

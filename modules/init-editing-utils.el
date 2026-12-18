@@ -1,3 +1,5 @@
+;;; init-editing-utils.el -*- lexical-binding: t; -*-
+
 (use-package apheleia
   :pin melpa
   :hook python-mode

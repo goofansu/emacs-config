@@ -1,3 +1,5 @@
+;;; init-writing.el -*- lexical-binding: t; -*-
+
 ;; notes
 (defvar my-notes-directory (expand-file-name "notes" my-code-directory))
 (defvar my-notes-bibliography-file (expand-file-name "reference.bib" my-notes-directory))

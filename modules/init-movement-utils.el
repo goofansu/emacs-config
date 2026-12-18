@@ -1,3 +1,5 @@
+;;; init-movement-utils.el -*- lexical-binding: t; -*-
+
 ;; Window
 (use-package window
   :ensure nil

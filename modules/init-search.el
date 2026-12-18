@@ -1,3 +1,5 @@
+;;; init-search.el -*- lexical-binding: t; -*-
+
 (use-package osx-dictionary
   :pin melpa
   :if (eq system-type 'darwin)

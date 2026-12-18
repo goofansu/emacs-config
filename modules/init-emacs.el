@@ -1,3 +1,5 @@
+;;; init-emacs.el -*- lexical-binding: t; -*-
+
 ;; Better defaults
 (require 'init-better-defaults)
 

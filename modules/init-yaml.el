@@ -1,3 +1,5 @@
+;;; init-yaml.el -*- lexical-binding: t; -*-
+
 (use-package yaml-mode
   :pin nongnu
   :mode ("Procfile\\'" "Procfile\\.dev\\'"))

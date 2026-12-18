@@ -1,3 +1,5 @@
+;;; init-markdown.el -*- lexical-binding: t; -*-
+
 (use-package markdown-mode
   :pin nongnu
   :bind

@@ -1,3 +1,5 @@
+;;; init-tree-sitter.el -*- lexical-binding: t; -*-
+
 (use-package treesit
   :ensure nil
   :init

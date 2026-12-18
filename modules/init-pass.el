@@ -1,3 +1,5 @@
+;;; init-pass.el -*- lexical-binding: t; -*-
+
 (use-package pass
   :pin melpa
   :init

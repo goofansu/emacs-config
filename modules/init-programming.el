@@ -1,3 +1,5 @@
+;;; init-programming.el -*- lexical-binding: t; -*-
+
 (require 'init-tree-sitter)
 (require 'init-data)
 (require 'init-docker)

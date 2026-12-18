@@ -1,3 +1,5 @@
+;;; init-git.el -*- lexical-binding: t; -*-
+
 (use-package magit
   :pin melpa
   :init

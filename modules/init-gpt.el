@@ -1,3 +1,5 @@
+;;; init-gpt.el -*- lexical-binding: t; -*-
+
 (use-package gptel
   :pin melpa
   :bind

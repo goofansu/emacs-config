@@ -1,3 +1,5 @@
+;;; init-ui.el -*- lexical-binding: t; -*-
+
 (use-package modus-themes
   :init
   (defun my/load-modus-theme ()

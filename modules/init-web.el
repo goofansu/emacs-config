@@ -1,3 +1,5 @@
+;;; init-web.el -*- lexical-binding: t; -*-
+
 (use-package web-mode
   :pin nongnu
   :mode ("\\.html\\'" "\\.erb\\'" "\\.vue\\'")

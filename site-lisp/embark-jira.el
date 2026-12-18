@@ -1,3 +1,5 @@
+;;; embark-jira.el -*- lexical-binding: t; -*-
+
 (defcustom embark-jira-host nil
   "Your JIRA host domain.")
 

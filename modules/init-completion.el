@@ -1,3 +1,5 @@
+;;; init-completion.el -*- lexical-binding: t; -*-
+
 (use-package corfu
   :init
   ;; Enable indentation+completion using the TAB key.

@@ -1,3 +1,5 @@
+;;; init-ux.el -*- lexical-binding: t; -*-
+
 (use-package whitespace
   :ensure nil
   :bind

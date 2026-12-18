@@ -1,3 +1,5 @@
+;;; init-better-defaults.el -*- lexical-binding: t; -*-
+
 (use-package emacs
   :ensure nil
   :init
